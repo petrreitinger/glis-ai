@@ -1,0 +1,24 @@
+# Backend
+glis-backend/target/
+glis-backend/*.jar
+glis-backend/.mvn/
+
+# Frontend
+glis-frontend/node_modules/
+glis-frontend/dist/
+
+# IDE & tools
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+*.log
+
+# Uploads (runtime data)
+uploads/

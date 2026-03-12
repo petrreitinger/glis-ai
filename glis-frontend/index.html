@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GLIS</title>
+  </head>
+  <body class="bg-obsidian text-white">
+    <div id="root"></div>
+    <!-- Polyfill: sockjs-client vyžaduje globální 'global' // sockjs-client requires global 'global' -->
+    <script>window.global = window;</script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
